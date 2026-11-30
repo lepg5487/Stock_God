@@ -33,12 +33,15 @@ layout: testlayouts
 ## 2026/11/30
 ```
 美國NVDA黃仁勳事情太多, 主觀不看好指數.
+昇達科, SpaceX"獵鷹9號(Falcon 9)"事件有時提早反應, 有時事件完反應. 11月29日有事件, 12月4日有事件.
 協易機, 已攻進SpaceX低軌衛星供應鏈.
+雙城論壇續辦, 本周向陸委會遞件申請, 預計12月中下旬登場, 長榮航,華航都會反應事件日早上是高點.
+Samsung正式推出首款AI智慧眼鏡Intelligent Eyewear, 預購11月12日, 12月10日美國正式販售. 沒有光波導元件, 沒有微投影.
 2026/12/1美國加州聖馬特奧將舉行人形機器人峰會(Humanoids Summit 2026), 特斯拉第三代Optimus機器人計劃進行現場演示.
 觀察中國宇樹科技, 觀察盟立,所羅門等等, 買進亞光, 12/02早上空手.
 9:10盟立漲停(買進亞光1), 10:10聯發科指數明顯V轉(買進亞光2), 10:54所羅門低點已過(買進亞光3), 11:00所羅門明顯V轉(買進亞光4), 11:05所羅門漲停(買進亞光5).
 ```
-[協易機攻進SpaceX](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=2913dbdf524b44b3803ee45f60bbae1a)
+[協易機攻進SpaceX](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=2913dbdf524b44b3803ee45f60bbae1a), [SpaceX最新事件歷史日期](https://www.orlandosentinel.com/2026/11/29/space-coast-launch-schedule/), [雙城論壇](https://money.udn.com/money/story/12622/9909919?from=edn_newestlist_rank&dark_mode=1), [SamsungAI智慧眼鏡](https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/), [AIAR眼鏡基本面](https://vocus.cc/article/6a15c0ddfd897800016442a5)
 
 ## 2026/11/27
 ```
