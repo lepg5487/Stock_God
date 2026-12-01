@@ -30,6 +30,15 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/01
+```
+浩鼎子公司新藥解盲成功, 造成浩鼎+10%.
+SpaceX德州Starbase園區興建大型資料中心計劃採用Bloom Energy的燃料電池, 造成Bloom Energy+24%.
+Bloom Energy概念股: 高力, 康舒, 金寶, 崇越. 8:45康舒期貨+10%, 開盤買進金寶(第一天).
+觀察中國宇樹科技, 觀察盟立,所羅門等等, 等待亞光(第二天), 12/02早上空手.
+```
+[SpaceX採用Bloom Energy的燃料電池](https://www.sinotrade.com.tw/richclub/news/6b0e0e0071992d5745286a2c), [浩鼎子公司新藥解盲成功](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=f65f599e097049f597c867cb2d4f43fe)
+
 ## 2026/11/30
 ```
 美國NVDA黃仁勳事情太多, 主觀不看好指數.
