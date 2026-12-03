@@ -30,6 +30,16 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/03
+```
+Bloom Energy概念股: 高力, 康舒, 宏致, 金寶, 崇越.
+先進封裝圓轉方基本面, 前段製程的光阻,顯影液,研磨液最終都會被移除, 只有封裝用的"聚醯亞胺(PI)"會永久留在晶圓上.
+聚醯亞胺(PI): 達邁,達勝.
+美元漲, 美股跌, 銅價跌, 油價跌, 金價跌, 美債殖利率跌 -> 極端流動性危機(現金為王) -> 觀察黃金下跌, 美元上漲 -> 費半加權下跌.
+空手等待, 等待00632R.
+```
+[宏致切入Bloom Energy電力供應鏈](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c6a11ef2-532d-41ca-ab5f-e40491f18895), [先進封裝圓轉方基本面](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=f61432b403b04cd1a45999d1d6c08f8b)
+
 ## 2026/12/02
 ```
 2026/11/30中國發布公告管制機器人關零組件出口, 造成台灣機器人開始上漲. 今天突然舊聞重複提起很有問題.
