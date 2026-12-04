@@ -35,7 +35,7 @@ layout: testlayouts
 2026/12/7-12/13在廣東珠海金灣機場舉行, 中國國際航空航天博覽會(中國珠海航展), 首次展示軍用雙足人形機器兵.
 Google等八大科技巨頭聯合聲明支持美國政府加速導入後量子密碼(PQC)政策, 造成比特幣盤中-15%.
 Palo Alto NetworksNetskope, CrowdStrike, SEALSQ等等美股量子+20%.
-量子電腦(後量子密碼(PQC)): 金寶(仁寶), 博磊, 千附精密(千附), 力旺(通寶半導體), 信驊, 普鴻, 華電網, 全景軟體.
+量子電腦(後量子密碼(PQC)): 金寶(仁寶), 博磊, 千附精密(千附), 力旺(通寶半導體), 信驊. 軟體: 普鴻, 華電網, 全景軟體, 中華資安.
 等待00632R. 開盤小小買進千附.
 ```
 [中國國際航空航天博覽會(中國珠海航展)](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=23eeb53bc36141609d9f09f273785195), [後量子密碼(PQC)](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=944f9d2cd5e2447b932fbf6489533929)
