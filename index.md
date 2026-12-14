@@ -30,17 +30,27 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/14
+```
+2026/12/15峰會G20台灣時間大約是約早上7~11點, 川普,習近平見面(利多).
+2026/12/15群聯法說會下午13:30, 找好位置買進南亞科.
+2026/12/18無人載具小聯盟成軍: 和大, 高鋒, 邦泰.
+2026/12/18美國參議會休會, NVDA黃仁勳不會再出事.
+工業電腦IPC資安: 研華, 威強電, 東擎, 立端, 其陽, 瑞祺電通.
+```
+[川普習近平見面時間](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=64849e188a914414bb6d0a18099faabe), [工業電腦IPC資安](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=573fddb657414945a1fd57d52ad05d17), [和大, 高鋒, 邦泰](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=2c59b3a2712a41b1a88a6eee17985337)
+
 ## 2026/12/04
 ```
 2026/12/7-12/13在廣東珠海金灣機場舉行, 中國國際航空航天博覽會(中國珠海航展), 首次展示軍用雙足人形機器兵.
 Google等八大科技巨頭聯合聲明支持美國政府加速導入後量子密碼(PQC)政策, 造成比特幣盤中-15%.
 Palo Alto NetworksNetskope, CrowdStrike, SEALSQ等等美股量子+20%.
 量子硬體(後量子密碼(PQC)): 金寶(仁寶), 博磊, 千附精密(千附), 力旺(通寶半導體), 信驊.
-量子軟體: 普鴻, 華電網, 全景軟體, 中華資安.
+量子軟體: 普鴻, 創泓科技, 華電網, 全景軟體, 中華資安.
 量子IP: 智原, 巨有科技, 凌陽(芯鼎).
 等待00632R. 開盤小小買進千附.
 ```
-[中國國際航空航天博覽會(中國珠海航展)](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=23eeb53bc36141609d9f09f273785195), [後量子密碼(PQC)](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=944f9d2cd5e2447b932fbf6489533929)
+[中國國際航空航天博覽會(中國珠海航展)](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=23eeb53bc36141609d9f09f273785195), [後量子密碼(PQC)](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=944f9d2cd5e2447b932fbf6489533929), [創泓科技](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=0790e2125ce34fd5834c7a72db2fc834)
 
 ## 2026/12/03
 ```
