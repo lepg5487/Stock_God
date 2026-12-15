@@ -41,7 +41,17 @@ layout: testlayouts
 觀察漢翔期貨, 中光電投控期貨, 買進世紀, 買進長榮航太.
 加權指數觀察記憶體, 美元指數停止上漲, 黃金停止下跌.
 ```
-[無人機百億訂單最快的新聞資訊網站1](https://def.ltn.com.tw/list/11),  [無人機百億訂單最快的新聞資訊網站2](https://def.ltn.com.tw/topic/%E7%84%A1%E4%BA%BA%E6%A9%9F)
+```
+2026/06/19雷虎, 國防自主無人載具採購特別條例政院拍板2100億採購無人機新聞造成第一次上漲, +10%.
+2026/06/25雷虎, 新聞造成第二次上漲, +100%.
+2026/11/17雷虎, 360億無人機採購案"正式招標投標截止時間"為12月15日上午9時,同日上午10時開標. +0%沒漲.
+2026/12/14雷虎, 360億無人機採購案新聞, 10點才開始上漲.
+2026/12/15雷虎, "正式招標投標截止時間", 開始上漲.
+```
+[2026/06/19無人機特別條例](https://meid.nat.gov.tw/casid/NewsView01.aspx?NID=A801B8691D96ECADA7FB7D9FE5F3E04726BC86E0585536CA35E98E038C53C77AA2A91B9CD3D7F3E6), [2026/06/25無人機特別條例](https://meid.nat.gov.tw/casid/NewsView01.aspx?NID=EC881EB2CE2F73E75F5F7DC3E9F9EF8A022117F34995B85E638FEC7204808404DEB912670F91570A).  
+[2026/11/17無人機360億](https://meid.nat.gov.tw/casid/NewsView01.aspx?NID=CBFF10BDD796483B18646E80444D0E2CFEB2D861226FD806BC760F873E12CFD027051FC1EDA24AED),[2026/12/14無人機360億](https://meid.nat.gov.tw/casid/NewsView01.aspx?NID=13CC0DD967A96A2276DA37D97782772B70D19B12638A48A14F33C337D0F8F7AE545CFE7D9FB005AB).  
+[無人機提早公告日期網站](https://meid.nat.gov.tw/casid/NewsList01.aspx?Cate=4f35ea04-452d-4954-9024-f6220dd6d324),  
+[無人機百億訂單最快的新聞資訊網站1](https://def.ltn.com.tw/list/11),  [無人機百億訂單最快的新聞資訊網站2](https://def.ltn.com.tw/topic/%E7%84%A1%E4%BA%BA%E6%A9%9F),  
 [2026/12/11無人機2E訂單世紀得標](https://web.pcc.gov.tw/tps/atm/AtmAwardWithoutSso/QueryAtmAwardDetail?pkAtmMain=NzEzNjExMzY=), [2026/12/15無人機訂單](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=2c1b261bf5934a0da4195bff30c34d3c), [未來更多無人機標案](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6b5e7e396ab5434d8408c57ad601d98d), [正達,無人機](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=663ed54baf174ff3a2ede00e7738c0fe), [達運光電,無人機](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=e86e06b4b10d4e71aa5862712a10cadf), [閎康,是德深化合作矽光子](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=c5f300546a1c4a068996471d4cac5a78)  
 
 <img width="1073" height="282" alt="image" src="https://github.com/user-attachments/assets/4991dfb4-0ba0-48ef-83e0-0714748257ff" />
