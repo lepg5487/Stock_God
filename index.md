@@ -41,9 +41,13 @@ layout: testlayouts
 觀察漢翔期貨, 中光電投控期貨, 買進世紀, 買進長榮航太.
 加權指數觀察記憶體, 美元指數停止上漲, 黃金停止下跌.
 ```
+[無人機百億訂單最快的新聞資訊網站1](https://def.ltn.com.tw/list/11),  [無人機百億訂單最快的新聞資訊網站2](https://def.ltn.com.tw/topic/%E7%84%A1%E4%BA%BA%E6%A9%9F)
 [2026/12/11無人機2E訂單世紀得標](https://web.pcc.gov.tw/tps/atm/AtmAwardWithoutSso/QueryAtmAwardDetail?pkAtmMain=NzEzNjExMzY=), [2026/12/15無人機訂單](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=2c1b261bf5934a0da4195bff30c34d3c), [未來更多無人機標案](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6b5e7e396ab5434d8408c57ad601d98d), [正達,無人機](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=663ed54baf174ff3a2ede00e7738c0fe), [達運光電,無人機](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=e86e06b4b10d4e71aa5862712a10cadf), [閎康,是德深化合作矽光子](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=c5f300546a1c4a068996471d4cac5a78)  
 
 <img width="1073" height="282" alt="image" src="https://github.com/user-attachments/assets/4991dfb4-0ba0-48ef-83e0-0714748257ff" />
+
+<img width="1101" height="160" alt="image" src="https://github.com/user-attachments/assets/3824a3ca-9002-4d6a-bb92-3ad6e7ed39d7" />
+
 
 ## 2026/12/14
 ```
