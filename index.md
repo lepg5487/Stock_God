@@ -30,6 +30,11 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/16
+```
+加權指數早上9:05破前低, 賣出空手等一下.
+```
+
 ## 2026/12/15
 ```
 閎康,是德深化合作矽光子.
