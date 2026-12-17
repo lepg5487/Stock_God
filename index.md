@@ -30,6 +30,14 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/17
+```
+2026/12/18美國參議會休會, NVDA黃仁勳不會再出事.
+後量子密碼(PQC): 力旺(晶心科,通寶半導體), 信驊(系微,新唐), 華邦電.
+10:33急跌買進華邦電.
+```
+[後量子密碼(PQC)概念股](https://www.bnext.com.tw/article/93373/post-quantum-cryptography-pqc-concept-stocks-taiwan)
+
 ## 2026/12/16
 ```
 加權指數早上9:05破前低, 賣出空手.
