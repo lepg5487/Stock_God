@@ -8,23 +8,23 @@ layout: testlayouts
 
 台灣時間晚上 2027/03/19. 美股[四巫日](https://www.taifex.com.tw/file/taifex/CHINESE/4/2027Calendar.pdf), 指數很震.  
 
-台灣時間晚上 2027/01/28.02:30. [FOMC利率決策公布時間](https://hk.investing.com/economic-calendar/fed-interest-rate-decision-168), ,[官方時間(Kevin Warsh)](https://www.federalreserve.gov/newsevents/calendar.htm), [升息機率](https://www.cmegroup.com/cn-t/markets/interest-rates/cme-fedwatch-tool.html), 指數高點或低點.  
+台灣時間晚上 2027/01/28.02:30. [FOMC利率決策公布時間](https://hk.investing.com/economic-calendar/fed-interest-rate-decision-168), ,[官方時間(Kevin Warsh)](https://www.federalreserve.gov/newsevents/calendar.htm), [升息機率](https://www.cmegroup.com/cn-t/markets/interest-rates/cme-fedwatch-tool.html).  
 
-台灣時間晚上 ? [美國聯邦公開市場委員會會議紀要(FOMC Minutes)](https://hk.investing.com/economic-calendar/federal-a%C3%A7%C4%B1k-piyasa-komitesi-(fomc)-toplant%C4%B1-tutanaklar%C4%B1-108), [官方時間](https://www.federalreserve.gov/newsevents/calendar.htm)
+台灣時間晚上 ? [美國聯邦公開市場委員會會議紀要(FOMC Minutes)](https://hk.investing.com/economic-calendar/federal-a%C3%A7%C4%B1k-piyasa-komitesi-(fomc)-toplant%C4%B1-tutanaklar%C4%B1-108), [官方時間](https://www.federalreserve.gov/newsevents/calendar.htm).  
 
 台灣時間晚上 2027/01/04.22:45. [美國製造業PMI](https://hk.investing.com/economic-calendar/manufacturing-pmi-829), 指數最壞下跌2天.  
 
 台灣時間晚上 ? [PCE物價指數](https://hk.investing.com/economic-calendar/core-pce-price-index-905), [PCE時間](https://www.newyorkfed.org/research/calendars/i-nov26.html),指數最壞下跌1天.  
 
-台灣時間晚上 2027/01/06.21:15. [(ADP National Employment Report)(小非農)美國非農就業人數ADP公布時間](https://hk.investing.com/economic-calendar/adp-nonfarm-employment-change-1), 提前判斷NFP公布時, 指數高點或低點.  
+台灣時間晚上 2027/01/06.21:15. [(ADP National Employment)(小非農)美國非農就業人數ADP公布時間](https://hk.investing.com/economic-calendar/adp-nonfarm-employment-change-1).  
 
-台灣時間晚上 ? [(Employment Situation)(大非農)美國非農就業人數NFP公布時間](https://hk.investing.com/economic-calendar/nonfarm-payrolls-227), 參考NFP判斷公布ADP, 指數高點或低點.  
+台灣時間晚上 ? [(Employment Situation)(大非農)美國非農就業人數NFP公布時間](https://hk.investing.com/economic-calendar/nonfarm-payrolls-227).  
 
-美國時間晚上 2027/01/08.23:00. [Survey of Consumer Expectations](https://www.newyorkfed.org/research/calendars/i-dec26.html), 提前判斷CPI公布時, 指數高點或低點.  
+美國時間晚上 2027/01/08.23:00. [Survey of Consumer Expectations](https://www.newyorkfed.org/research/calendars/i-dec26.html), 多空反轉日期.  
 
-美國時間晚上 ? [美國居民消費價格指數CPI(Consumer Price Index)](https://www.newyorkfed.org/research/calendars/i-dec26.html), 指數高點或低點.  
+美國時間晚上 ? [美國居民消費價格指數CPI(Consumer Price Index)](https://www.newyorkfed.org/research/calendars/i-dec26.html).  
 
-台灣時間晚上 ? [美國聯準會褐皮書(Beige Book)](https://hk.investing.com/economic-calendar/beige-book-10), [準確時間](https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm), 指數高點或低點.  
+台灣時間晚上 ? [美國聯準會褐皮書(Beige Book)](https://hk.investing.com/economic-calendar/beige-book-10), [準確時間](https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm).  
 
 [2027/01/01休市](https://www.twse.com.tw/zh/holidaySchedule/holidaySchedule)  
 
