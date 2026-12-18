@@ -30,6 +30,11 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/18
+```
+空手等待買進反一.
+```
+
 ## 2026/12/17
 ```
 2026/12/18美國參議會休會, NVDA黃仁勳不會再出事.
