@@ -30,6 +30,14 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/21
+```
+QKD(量子金鑰分發): 聯亞, 華星光, 威世波, 光環, 光聖, 統新, 東典光電.
+QKD和低軌衛星高度連結, 華通,昇達科台灣QKD布局第一梯隊廠商.
+12/22早上買進00632R, 觀察美元,黃金,美國30年殖利率.
+```
+[QKD](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=771e0e8a92cf4e58813a94203e0ee283), [QKD與低軌衛星高度連結](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=9e52ade668cb4dbea60517ae55d2935b)
+
 ## 2026/12/18
 ```
 股票資安起長邏輯: 軟體量子資安(普鴻,中華資安等等) -> 量子密碼資安->(力旺,信驊等等) -> 硬體量子資安(工業電腦,網通)(新漢,立端).
