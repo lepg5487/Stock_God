@@ -37,7 +37,7 @@ layout: testlayouts
 機器人最強: 大銀微系統, 全球傳動, 上銀, 所羅門, 盟立.
 等待00632R, 等待到2026/12/30~31, 觀察美元,黃金,美國30年殖利率.
 ```
-[CES 2027機器人](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=5fba7bd217c8499ba2392cc45f9f21f9)
+[CES 2027機器人](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=5fba7bd217c8499ba2392cc45f9f21f9), [AI算力Token價格走勢圖](https://www.macromicro.me/charts/156928/u-s-ramp-ai-indextoken-price-per-million)
 
 ## 2026/12/21
 ```
