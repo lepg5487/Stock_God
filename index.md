@@ -30,6 +30,19 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/24
+```
+外資摩根士丹利發布140頁機器人產業重磅報告, 點名上銀, 和大. 造成和大開盤漲停帶動高峰漲停.
+台灣電力股份有限公司,每年1~4月"有政府標案"和破"億"價格的公司都會開始起漲, 決標公告日期後4~5天都是買點, 華城都會漲.
+國防部,無人機"截止日期"是雷虎起漲日.
+```
+[上銀,和大](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=61769189c46845b991f1ba061ab80d69),  
+[最心超好用政府查詢網頁(台灣電力股份有限公司)](https://tobid.tw/?tab=award&year=&unit_id=3.13.31&unit_label=%E5%8F%B0%E7%81%A3%E9%9B%BB%E5%8A%9B%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8),
+[無人機標案政府查詢網頁(國防部)](https://app.acebidx.com/tender?displayedFilters=%5B%5D&filter=%7B%22q%22%3A%22%E5%9C%8B%E9%98%B2%E9%83%A8%22%7D&order=DESC&page=1&perPage=50&sort=budget),
+<img width="2136" height="395" alt="image" src="https://github.com/user-attachments/assets/3a1bb4c5-1db9-4f07-96bf-539ed0c50f28" />
+<img width="1174" height="129" alt="image" src="https://github.com/user-attachments/assets/7329b4bd-2442-4d3f-964f-051f83dd5d1d" />
+
+
 ## 2026/12/23
 ```
 最近流行的題材股龍頭跌停時是買進00632R的指標, 智邦(網通資安), 力旺(PQC).
