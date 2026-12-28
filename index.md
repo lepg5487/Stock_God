@@ -18,7 +18,7 @@ layout: testlayouts
 
 台灣時間晚上 2027/01/06.21:15. [(ADP National Employment)(小非農)美國非農就業人數ADP公布時間](https://hk.investing.com/economic-calendar/adp-nonfarm-employment-change-1).  
 
-台灣時間晚上 ? [(Employment Situation)(大非農)美國非農就業人數NFP公布時間](https://hk.investing.com/economic-calendar/nonfarm-payrolls-227).  
+台灣時間晚上 2027/01/08.21:30. [(Employment Situation)(大非農)美國非農就業人數NFP公布時間](https://hk.investing.com/economic-calendar/nonfarm-payrolls-227).  
 
 美國時間晚上 2027/01/08.23:00. [Survey of Consumer Expectations](https://www.newyorkfed.org/research/calendars/i-dec26.html), 多空反轉日期.  
 
@@ -29,6 +29,14 @@ layout: testlayouts
 [2027/01/01休市](https://www.twse.com.tw/zh/holidaySchedule/holidaySchedule)  
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
+
+## 2026/12/28
+```
+後量子資安產業聯盟(PQC-CIA)數位發展部數位產業署成立的產官學研合作平臺, 有上市櫃的產品只有中華資安, 合作夥伴有:中華資安,大世科,安碁資訊,全景軟體,華電網,凌群.
+政府「國家藥物韌性整備計畫」第一年研發補助名單, 台康生技,台耀,益得,中化,生達,永信,瑩碩,藥華藥,南光,醣聯,健喬.
+等待00632R, 等待2026/12/30附近開始做多. 1月初網通->1月中雷虎->1月底統新->2月華城.
+```
+[後量子資安產業聯盟](https://secpaas.org.tw/W_Menu_Company?ID=7), [國家藥物韌性整備計畫研發補助名單](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=1a515240a1b14b958105d5a42076c3da)
 
 ## 2026/12/24
 ```
