@@ -30,6 +30,14 @@ layout: testlayouts
 
 [全球財經行事曆](https://www.macromicro.me/calendar#macro)  
 
+## 2026/12/29
+```
+聯陽,嵌入式控制器(EC)和輸出入控制晶片(uC SIO)導入後量子密碼(PQC),通過美國國家標準暨技術研究院(NIST)演算法驗證,獲全球第一大PC品牌廠採用.
+NVDA尾盤V起來, 早上賣出00632R.
+觀察立端,瑞琪電通,智邦,力旺, 買進其陽.
+```
+[聯陽攻後量子密碼](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=66c3febebda341fbbc844707dee991cd)
+
 ## 2026/12/28
 ```
 後量子資安產業聯盟(PQC-CIA)數位發展部數位產業署成立的產官學研合作平臺, 有上市櫃的產品只有中華資安, 合作夥伴有:中華資安,大世科,安碁資訊,全景軟體,華電網,凌群.
