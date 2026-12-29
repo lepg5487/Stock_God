@@ -34,7 +34,7 @@ layout: testlayouts
 ```
 聯陽,嵌入式控制器(EC)和輸出入控制晶片(uC SIO)導入後量子密碼(PQC),通過美國國家標準暨技術研究院(NIST)演算法驗證,獲全球第一大PC品牌廠採用.
 NVDA尾盤V起來, 早上賣出00632R.
-觀察立端,瑞琪電通,智邦,力旺, 買進其陽.
+觀察CISCO,立端,瑞琪電通,智邦,力旺, 買進其陽. 買進啟碁.
 ```
 [聯陽攻後量子密碼](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=66c3febebda341fbbc844707dee991cd)
 
