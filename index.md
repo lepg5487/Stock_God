@@ -32,9 +32,13 @@ layout: testlayouts
 
 ## 2026/12/30
 ```
-
-觀察CISCO,立端,瑞琪電通,智邦,力旺, 等待其陽,停損啟碁,選錯可惜.
+數位發展部內政部戶籍資料庫, 遭駭客疑似使用AI工具繞過MyData身分驗證程式, 取得戶籍與國民身分證資料. 造成所有軟體資安股漲停.
+2027/02/09首次同台出席衆議院能源和商業委員會聽證會,  SpaceX馬斯克, OpenAI首席執行官Sam Altman, Anthropic首席執行官Dario Amodei,Google首席執行官Sundar Pichai, Meta首席執行官馬克祖克柏.
+聽證會前都會指數一直漲, 聽證會結束指數會崩盤, 時間在農曆春節假期, 過年期間空手或00632R.
+觀察CISCO,瑞琪電通,智邦,力旺, 等待其陽, 尾盤同亨13:00漲停,買進立端.
+昨天啟碁,精誠,神準,三選一選錯,避開20億股本以上的.
 ```
+[數位發展部內政部戶籍資料庫遭駭](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6c7de22dd19c4f5b99eda72a6ccaadd5), [](https://news.futunn.com/t/hk/post/1008511255/qyjV3j7Qmb)
 
 ## 2026/12/29
 ```
