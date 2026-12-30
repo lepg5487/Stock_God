@@ -40,6 +40,13 @@ layout: testlayouts
 主觀最晚空手時間2027/01/08.
 ```
 [數位發展部內政部戶籍資料庫遭駭](https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6c7de22dd19c4f5b99eda72a6ccaadd5), [巨頭CEO民主黨主導的國會質詢](https://news.futunn.com/t/hk/post/1008511255/qyjV3j7Qmb)
+```
+A10 Networks公司互動
+供應商(最上游): 其陽,立端,廣積.
+競爭者(同產品): 安瑞-KY.
+客戶(台灣代理商): 豪勉,昕奇雲端.
+```
+[A10 Networks公司互動, URL能更改美股ATEN.US和台股6245.TW](https://stock.capital.com.tw/z/zn/zng/zng.djhtm?a=ATEN.US&b=E)
 
 ## 2026/12/29
 ```
